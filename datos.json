@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "escala": {
+    "nombre": "Paso de la Patria",
+    "cero_igin_m": null,
+    "alerta_m": 6.5,
+    "evacuacion_m": 7.0,
+    "calibracion_m": 0
+  },
+  "lectura": {
+    "fecha": "2026-12-21",
+    "altura_m": 8.58,
+    "variacion_m": 0.07,
+    "fuente": "Prefectura Naval Argentina (lecturas publicadas por el INA, vía Copernicus Argentina)",
+    "url": "https://copernicus.com.ar/rio/paso-de-la-patria"
+  },
+  "consultado": "2026-12-21T11:39:00Z",
+  "estado": "ok",
+  "mensaje": "",
+  "historial": [
+    {
+      "fecha": "2026-12-15",
+      "altura_m": 7.11,
+      "tipo": "publicado",
+      "fuente": "Prensa y portales que citan a Prefectura"
+    },
+    {
+      "fecha": "2026-12-16",
+      "altura_m": 7.21,
+      "tipo": "publicado",
+      "fuente": "Prensa y portales que citan a Prefectura"
+    },
+    {
+      "fecha": "2026-12-17",
+      "altura_m": 7.55,
+      "tipo": "publicado",
+      "fuente": "Prensa y portales que citan a Prefectura"
+    },
+    {
+      "fecha": "2026-12-20",
+      "altura_m": 8.49,
+      "tipo": "publicado",
+      "fuente": "Prensa y portales que citan a Prefectura"
+    },
+    {
+      "fecha": "2026-12-21",
+      "altura_m": 8.58,
+      "tipo": "publicado",
+      "fuente": "Prensa y portales que citan a Prefectura"
+    }
+  ]
+}

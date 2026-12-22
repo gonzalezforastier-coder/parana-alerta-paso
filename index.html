@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07343a">
+<title>Altura Paraná Paso de la Patria</title>
+<meta name="description" content="Altura del río Paraná en Puerto Paso de la Patria según Prefectura Naval Argentina e INA, y mapa de relieve de Paso de la Patria.">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" integrity="sha384-MinO0mNliZ3vwppuPOUnGa+iq619pfMhLVUXfC4LHwSCvF9H+6P/KO4Q7qBOYV5V" crossorigin="anonymous">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <a href="#inicio"><span>PP</span> Altura Paraná Paso de la Patria</a>
+  <nav class="phones" aria-label="Teléfonos">
+    <a href="tel:103">103 Defensa Civil</a><a href="tel:106">106 Prefectura</a><a href="tel:911">911 Emergencias</a>
+  </nav>
+</header>
+
+<main id="inicio">
+  <div id="banner" class="banner" role="status" hidden></div>
+
+  <section class="headline" aria-live="polite">
+    <div>
+      <p class="eyebrow">PUERTO PASO DE LA PATRIA · ÚLTIMA LECTURA OFICIAL</p>
+      <h1><span id="altura">–</span> <small>m</small></h1>
+      <p class="source" id="fuente-linea">Cargando datos…</p>
+    </div>
+    <div class="trend"><b id="tendencia">–</b><span id="variacion"></span></div>
+  </section>
+
+  <div class="levels" aria-label="Niveles de referencia">
+    <div><span>ALERTA</span><b id="nivel-alerta">6,50 m</b></div>
+    <div><span>EVACUACIÓN</span><b id="nivel-evac">7,00 m</b></div>
+    <div id="nivel-actual"><span>NIVEL ACTUAL</span><b>–</b></div>
+  </div>
+
+  <section class="map-card" aria-labelledby="titulo-mapa">
+    <div class="map-title">
+      <div><p class="eyebrow light">PASO DE LA PATRIA</p><h2 id="titulo-mapa">Mapa de cotas</h2></div>
+      <span>Tocá cualquier lugar para consultar su cota aproximada</span>
+    </div>
+
+    <div id="terrain-map" aria-label="Mapa interactivo de cotas aproximadas de Paso de la Patria"></div>
+    <div class="terrain-key">
+      <span><i class="k-line"></i>Curvas de nivel</span>
+      
+      <b id="terrain-readout">Tocá el mapa para consultar una cota aproximada</b>
+    </div>
+  </section>
+
+  <section class="chart-card" aria-labelledby="titulo-grafico">
+    <div class="chart-head"><div><p class="eyebrow">PUERTO PASO DE LA PATRIA</p><h2 id="titulo-grafico">Altura del río</h2></div></div>
+    <svg id="grafico" viewBox="0 0 1000 380" role="img" aria-label="Evolución de la altura del río Paraná en Puerto Paso de la Patria"></svg>
+    <div class="legend">
+      <span><i class="l-obs"></i>Lectura publicada</span>
+      <span><i class="l-calc"></i>Valor calculado a partir de datos publicados</span>
+      <span><i class="l-alerta"></i>Alerta</span>
+      <span><i class="l-evac"></i>Evacuación</span>
+    </div>
+  </section>
+
+  <p class="aviso">
+    <b>Aviso.</b> Esta página reproduce información pública de Prefectura Naval Argentina y se actualiza automáticamente cuando la fuente publica una lectura nueva. No es un organismo oficial ni un servicio de alerta. Las alturas y las cotas del terreno son aproximadas y pueden contener errores o demoras. Si la fuente oficial no actualiza, esta página tampoco lo hace. Ante una crecida, seguí las indicaciones de Defensa Civil y Prefectura.
+  </p>
+  <p class="aviso">
+    Fuentes: lecturas de Prefectura Naval Argentina, tomadas de las páginas que las republican y las citan: <a href="https://rioparana.com.ar/rio/paso-de-la-patria">rioparana.com.ar</a>, <a href="https://copernicus.com.ar/rio/paso-de-la-patria">Copernicus Argentina</a> y el <a href="https://alerta.ina.gob.ar/a5/diario/reporte_diario">reporte diario del INA</a>; se muestra la de fecha más reciente y el encabezado indica de cuál salió. Cotas del terreno: modelo de elevación Terrarium (aproximado); imagen: Esri World Imagery.
+  </p>
+</main>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" integrity="sha384-SYKAG6cglRMN0RVvhNeBY0r3FYKNOJtznwA0v7B5Vp9tr31xAHsZC0DqkQ/pZDmj" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/maplibre-contour@0.1.0/dist/index.min.js" integrity="sha384-rKd9nNV3F43xwxeA6WNNsPH+cMYQl6SEM+/HDoU/sgeuK+faXwhqXYA0Pwp0COXT" crossorigin="anonymous"></script>
+<script src="app.js"></script>
+</body>
+</html>
