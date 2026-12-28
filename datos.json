@@ -8,13 +8,13 @@
     "calibracion_m": 0
   },
   "lectura": {
-    "fecha": "2026-12-27",
-    "altura_m": 8.82,
-    "variacion_m": 0.07,
+    "fecha": "2026-12-28",
+    "altura_m": 8.84,
+    "variacion_m": 0.02,
     "fuente": "Prefectura Naval Argentina (lecturas publicadas por el INA, vía Copernicus Argentina)",
     "url": "https://copernicus.com.ar/rio/paso-de-la-patria"
   },
-  "consultado": "2026-12-28T02:00:25Z",
+  "consultado": "2026-12-28T09:39:38Z",
   "estado": "ok",
   "mensaje": "",
   "historial": [
@@ -81,6 +81,12 @@
     {
       "fecha": "2026-12-27",
       "altura_m": 8.82,
+      "tipo": "publicado",
+      "fuente": "Prefectura Naval Argentina (lecturas publicadas por el INA, vía Copernicus Argentina)"
+    },
+    {
+      "fecha": "2026-12-28",
+      "altura_m": 8.84,
       "tipo": "publicado",
       "fuente": "Prefectura Naval Argentina (lecturas publicadas por el INA, vía Copernicus Argentina)"
     }
